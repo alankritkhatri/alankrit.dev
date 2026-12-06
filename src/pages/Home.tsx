@@ -14,7 +14,7 @@ type Project = Content["projects"][number] & {
   isImage?: boolean;
   isDotFont?: boolean;
 };
-type WorkItem = Content["work"][number] & { isImage?: boolean };
+type WorkItem = Content["work"][number] & { isImage?: boolean; tags?: string[] };
 type NavLink = Content["navLinks"][number];
 type Social = Content["social"][number];
 
@@ -471,7 +471,17 @@ const Home = () => {
                   )}
                 </div>
                 <div className="flex-1">
-                  <h3>{job.company}</h3>
+                  <h3 className="flex items-center gap-2 flex-wrap">
+                    {job.company}
+                    {job.tags?.map((tag) => (
+                      <span
+                        key={tag}
+                        className={`work-tag ${tag.startsWith("YC") ? "work-tag-yc" : "work-tag-techstars"}`}
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </h3>
                   <p>
                     {job.role} · {job.period}
                   </p>
