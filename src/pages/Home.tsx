@@ -13,6 +13,7 @@ type Repo = Content["oss"][number];
 type Project = Content["projects"][number] & {
   isImage?: boolean;
   isDotFont?: boolean;
+  tags?: string[];
 };
 type WorkItem = Content["work"][number] & { isImage?: boolean; tags?: string[] };
 type NavLink = Content["navLinks"][number];
@@ -339,13 +340,14 @@ const Home = () => {
                 </div>
               </div>
             ) : (
-              <>
+              <div className="flex items-center gap-2">
+                <FaSpotify className="text-[#1DB954] size-4 shrink-0" />
                 <span className="muted text-200">{listening.status}</span>
                 {listening.track && <strong>{listening.track}</strong>}
                 <span className="dancer" aria-label="Loading">
                   🕺
                 </span>
-              </>
+              </div>
             )}
           </div>
           <div className="location-text !mb-0 whitespace-nowrap">
@@ -439,7 +441,14 @@ const Home = () => {
                   )}
                 </div>
                 <div className="flex-1">
-                  <h3>{project.name}</h3>
+                  <h3 className="flex items-center gap-2 flex-wrap">
+                    {project.name}
+                    {project.tags?.map((tag) => (
+                      <span key={tag} className="work-tag work-tag-beta">
+                        {tag}
+                      </span>
+                    ))}
+                  </h3>
                   <p>{project.description}</p>
                 </div>
                 <span className="open-button">Open</span>

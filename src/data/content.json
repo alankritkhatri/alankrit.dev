@@ -30,6 +30,14 @@
   ],
   "projects": [
     {
+      "name": "Hackier.dev",
+      "description": "Custom CRM for a 25+ person loan settlement agency: lead routing, WhatsApp automation & e-signing",
+      "url": "https://hackier.dev/",
+      "icon": "/hackier-logo.png",
+      "isImage": true,
+      "tags": ["Beta"]
+    },
+    {
       "name": "Keechu",
       "description": "All in one Productivity tool to manage Tasks, Habits, Bookmarks, Calendars, Notes, Clipboard",
       "url": "https://www.keechu.com",
@@ -70,7 +78,7 @@
       "company": "Xeno",
       "role": "Product Intern",
       "period": "Aug 2023 – Feb 2024",
-      "url": "https://www.xeno.in",
+      "url": "https://xeno.ai",
       "logo": "/xeno-logo.png",
       "isImage": true,
       "tags": ["Techstars"],
@@ -89,15 +97,16 @@
       "logoTextColor": "#ffffff"
     },
     {
-      "company": "Superpage (Appy)",
+      "company": "Superpage (acq. by AppX)",
       "role": "Growth Intern",
       "period": "Jun 2021 – Aug 2021",
-      "description": "GTM launch videos, social media, cold outreach, and content creation",
-      "url": "https://superpage.app",
-      "logo": "S",
-      "isImage": false,
-      "logoColor": "#f97316",
-      "logoTextColor": "#ffffff"
+      "description": "GTM, launch videos, social media, cold outreach, and content creation",
+      "url": "https://www.ycombinator.com/companies/appx",
+      "logo": "/appx-logo.png",
+      "isImage": true,
+      "tags": ["YC S21"],
+      "logoColor": "#ffffff",
+      "logoTextColor": "#000000"
     }
   ],
   "social": [
