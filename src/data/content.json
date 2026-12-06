@@ -46,8 +46,9 @@
   ],
   "work": [
     {
-      "company": "RevenueHero.io",
-      "description": "Revenue acceleration platform - Software Engineer",
+      "company": "RevenueHero",
+      "role": "Product Engineer",
+      "period": "Feb 2026 – Present",
       "url": "https://revenuehero.io",
       "logo": "R",
       "isImage": false,
@@ -55,13 +56,56 @@
       "logoTextColor": "#ffffff"
     },
     {
-      "company": "Docstribe",
-      "description": "AI Healthcare platform - Software Engineer",
+      "company": "DocsTribe AI",
+      "role": "Founding Engineer",
+      "period": "Jul 2025 – Dec 2025",
       "url": "https://docstribe.com",
       "logo": "/docstribe_ai_healthcare_logo.jpeg",
       "isImage": true,
       "logoColor": "#ffffff",
       "logoTextColor": "#000000"
+    },
+    {
+      "company": "DocsTribe AI",
+      "role": "Software Engineering Intern",
+      "period": "Sep 2024 – Jul 2025",
+      "description": "Full Stack Developer · Node.js, Flask, React, Python, JavaScript, MongoDB, Google Cloud, Docker, HTML, CSS, Figma",
+      "url": "https://docstribe.com",
+      "logo": "/docstribe_ai_healthcare_logo.jpeg",
+      "isImage": true,
+      "logoColor": "#ffffff",
+      "logoTextColor": "#000000"
+    },
+    {
+      "company": "Xeno",
+      "role": "Product Intern",
+      "period": "Aug 2023 – Feb 2024",
+      "url": "https://www.xeno.in",
+      "logo": "X",
+      "isImage": false,
+      "logoColor": "#1677ff",
+      "logoTextColor": "#ffffff"
+    },
+    {
+      "company": "Weekday",
+      "role": "Product Ops Intern",
+      "period": "Jan 2022 – Jun 2022",
+      "url": "https://www.weekday.works",
+      "logo": "W",
+      "isImage": false,
+      "logoColor": "#303030",
+      "logoTextColor": "#ffffff"
+    },
+    {
+      "company": "Superpage (Appy)",
+      "role": "Growth Intern",
+      "period": "Jun 2021 – Aug 2021",
+      "description": "GTM launch videos, social media, cold outreach, and content creation",
+      "url": "https://superpage.app",
+      "logo": "S",
+      "isImage": false,
+      "logoColor": "#f97316",
+      "logoTextColor": "#ffffff"
     }
   ],
   "social": [

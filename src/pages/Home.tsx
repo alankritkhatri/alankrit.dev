@@ -472,7 +472,10 @@ const Home = () => {
                 </div>
                 <div className="flex-1">
                   <h3>{job.company}</h3>
-                  <p>{job.description}</p>
+                  <p>
+                    {job.role} · {job.period}
+                  </p>
+                  {job.description && <p>{job.description}</p>}
                 </div>
                 <span className="open-button">Open</span>
               </a>
