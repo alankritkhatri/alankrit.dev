@@ -538,3 +538,23 @@ body {
     font-size: 0.75rem;
   }
 }
+
+.work-tag {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 0.6rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 0.2rem 0.4rem;
+  border-radius: 6px;
+  letter-spacing: 0.02em;
+}
+.work-tag-yc {
+  background: rgba(242, 101, 34, 0.15);
+  color: #f26522;
+  border: 1px solid rgba(242, 101, 34, 0.4);
+}
+.work-tag-techstars {
+  background: rgba(57, 210, 120, 0.12);
+  color: #39d278;
+  border: 1px solid rgba(57, 210, 120, 0.4);
+}
